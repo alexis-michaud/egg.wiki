@@ -2,14 +2,16 @@ This page provides explanations about the structure of the `peakdet_inter` back 
 
 The main script, `peakdet_inter`, calls the function `FO`.
 
-In turn, `FO` calls the following functions: 
+* In turn, `FO` calls the following functions: 
 
-* `CRO` to find crossings with the threshold on the derivative of the electroglottographic signal
+   * `CRO` to find crossings with the threshold on the derivative of the electroglottographic signal
 
-* `AMPOS` to detect the amplitude and position of all the peaks in the portion of signal
+   * `AMPOS` to detect the amplitude and position of all the peaks in the portion of signal
 
-* `detectmult` to detect double / multiple closing peaks
+      * In turn, `AMPOS` calls `peakshape`. **This is a key component of the back-end**. Analysis of peak shape is performed inside this function.
 
-* `simp` to select one peak for calculation of f0
+   * `detectmult` to detect double / multiple closing peaks
+
+   * `simp` to select one peak for calculation of f0
 
 
