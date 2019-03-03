@@ -6,7 +6,7 @@ In turn, `FO` calls the following functions:
 
 * `CRO` to find crossings with the threshold on the derivative of the electroglottographic signal
 
-* `AMPOS` to detect the amplitude and position of all the peaks in the portion of 
+* `AMPOS` to detect the amplitude and position of all the peaks in the portion of signal
 
 * `detectmult` to detect double / multiple closing peaks
 
