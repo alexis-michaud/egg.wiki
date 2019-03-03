@@ -1,0 +1,1 @@
+This page provides explanations about the structure of the `peakdet_inter` back end.
