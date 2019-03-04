@@ -1,4 +1,4 @@
-This page provides explanations about the structure of the `peakdet_inter` back end. (Work in progress.)
+This page provides explanations about the structure of the `peakdet_inter` back end. (Work in progress towards version 1.1.)
 
 * The main script, `peakdet_inter`, operates on a WAV file that contains several tokens (typically syllables. For each of these tokens, it calls the function `FO`.
 
