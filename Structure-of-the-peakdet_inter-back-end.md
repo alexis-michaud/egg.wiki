@@ -1,6 +1,6 @@
 This page provides explanations about the structure of the `peakdet_inter` back end. (Work in progress.)
 
-The main script, `peakdet_inter`, calls the function `FO`.
+* The main script, `peakdet_inter`, calls the function `FO`.
 
 * In turn, `FO` calls the following functions: 
 
