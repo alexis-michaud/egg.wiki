@@ -4,3 +4,4 @@ The README file for each folder contains detailed information about its contents
 
 * [An explanation about the organization of functions for `peakdet_inter`](https://github.com/alexis-michaud/egg/wiki/Structure-of-the-peakdet_inter-back-end)
 
+* [a planned page containing Tips about using `peakdet_inter`, with detailed examples](https://github.com/alexis-michaud/egg/wiki/Tips-about-using-peakdet_inter)
